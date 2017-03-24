@@ -9,7 +9,7 @@
 1. Una vez instaladas las dependencias se debe crear una base de datos de nombre `food`, además de un usuario `food` con contraseña `food` y permisos:
     1. `CREATE DATABASE food;`
     1. `CREATE USER 'food'@localhost' IDENTIFIED BY 'food';`
-    1. `GRANT ALL PRIVILEGES * . * TO 'food'@'localhost';`
+    1. `GRANT ALL PRIVILEGES ON * . * TO 'food'@'localhost';`
 
 > Nota: No es recomendable utilizar la operación de maven `clean` con frecuencia cuando se quiera ejecutar el proyecto ya que podría llevar cierto tiempo.
 
